@@ -2,7 +2,7 @@
 
 ## 1. Research
 
-Collect 5-15 current platform-native examples for the category. Record:
+Collect 5-15 current platform-native examples for the category. Use `templates/research-template.csv` or recreate its columns in a spreadsheet. Record:
 
 - Platform and search term
 - Post format
@@ -17,9 +17,24 @@ Collect 5-15 current platform-native examples for the category. Record:
 
 Do not treat search-result text alone as enough evidence. When feasible, visually inspect screenshots or videos.
 
+Good research inputs include:
+
+- User-provided mock or screenshot
+- TikTok/Instagram search results for category terms
+- Creator posts with visible saves/comments/likes
+- Brand or retailer posts that look platform-native
+- Comment sections revealing repeated buyer questions
+
+Weak research inputs include:
+
+- Generic blog advice without platform visuals
+- Search-result titles without opening frames
+- AI-generated design inspiration
+- Old examples that no longer match current platform behavior
+
 ## 2. Format Extraction
 
-Convert examples into reusable formats:
+Convert examples into reusable formats. For winning examples, fill `templates/winning-post-audit.md` before writing new posts:
 
 | Format | Best for | Slide flow | CTA | Risk |
 | --- | --- | --- | --- | --- |
@@ -34,8 +49,8 @@ Convert examples into reusable formats:
 Create a CSV or table with:
 
 ```csv
-id,format,category,hook,slide_plan,caption_seed,cta,evidence,compliance_note
-001,Tier table,face powder,"Powder choice changes by skin type","1 Hook|2 Tier|3 Oily skin|4 Dry skin|5 CTA","For people choosing face powder by skin type...","Comment skin type and budget","Observed tier/matrix posts","Avoid cure or guaranteed longevity claims"
+id,format,category,hook,slide_plan,caption_seed,cta,evidence_pattern,compliance_note
+001,Tier table,face powder,"Powder choice changes by skin type","1 Hook|2 Tier|3 Oily skin|4 Dry skin|5 CTA","For people choosing face powder by skin type...","Comment skin type and budget","Observed tier/matrix posts with skin-type segmentation","Avoid cure or guaranteed longevity claims"
 ```
 
 Use the bank to generate multiple posts from one category:
@@ -55,6 +70,16 @@ A strong carousel usually has:
 5. Comment/save CTA
 
 For TikTok photo posts and Instagram carousels, prefer 5-7 slides at 1080x1920.
+
+## 4.5 Mock Expansion
+
+When the user gives a mock and asks for many similar posts:
+
+1. Identify the mock's structural pattern: hook, promise, slide count, density, product role, CTA.
+2. Compare it against at least 3 winning examples if the mock quality is uncertain.
+3. Preserve the pattern only if it feels platform-native.
+4. Generate variants across categories, buyer segments, price bands, seasons, and comment prompts.
+5. Keep 20-30% of variants close to the mock and 70-80% improved from research patterns.
 
 ## 5. Visual Direction
 
@@ -79,3 +104,10 @@ Typical deliverables:
 - Visual audit notes
 
 Keep raw evidence and publishable outputs separate.
+
+When delivering from winning-post research mode, include a short evidence summary:
+
+- Number of examples inspected
+- Winning patterns found
+- Patterns intentionally avoided
+- Any assumptions or missing evidence

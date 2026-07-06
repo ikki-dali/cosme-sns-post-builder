@@ -5,17 +5,28 @@ description: Build cosmetics and beauty SNS post production kits from research, 
 
 # Cosme SNS Post Builder
 
-Use this skill to turn a cosmetics topic into a repeatable SNS production kit: research notes, post formats, content banks, carousel slide specs, caption drafts, and a visual audit loop.
+Use this skill to turn a cosmetics topic, mock, or winning post reference into a repeatable SNS production kit: research notes, post formats, content banks, carousel slide specs, caption drafts, and a visual audit loop.
+
+## Operating Modes
+
+Choose one mode before producing ideas:
+
+- Mock expansion mode: use when the user provides a mock, screenshot, draft, or direction and asks for many similar posts. Preserve the useful structure, then vary category, hook, product angle, CTA, density, and slide flow.
+- Winning-post research mode: use when the user asks what is working now, wants higher hit-rate ideas, or gives only a broad category. Research current platform-native posts first, fill `templates/research-template.csv`, then use `templates/winning-post-audit.md` to extract reusable patterns before making posts.
+- Hybrid mode: use when a mock exists but quality is uncertain. Audit the mock against winning examples, keep only what matches the platform, then generate improved variants.
+
+Default to winning-post research mode when the user says `当たってるやつ`, `伸びてるやつ`, `リサーチして`, `TikTokっぽく`, `Instagramっぽく`, or gives a broad category without a clear style.
 
 ## Core Workflow
 
 1. Define the account premise: audience, category, platform, posting surface, face/no-face constraints, affiliate/PR status, and production capacity.
-2. Research real platform-native examples before designing. Prefer current TikTok/Instagram search results, creator posts, ad libraries, brand pages, and saved screenshots over generic marketing advice.
-3. Extract formats, not exact creative. Capture hooks, slide structures, density, visual grammar, CTA patterns, and comment loops. Do not copy creator wording, layout, images, or identity.
-4. Build a production bank with columns for `id`, `format`, `category`, `hook`, `slide_plan`, `caption_seed`, `cta`, `evidence`, and `compliance_note`.
-5. Make 3 visual directions before final generation when no direction has been accepted. Use `references/visual-audit.md` to judge whether the output feels native to beauty SNS.
-6. Generate 9:16 assets only after the content bank and visual direction are accepted or clearly implied.
-7. Run a rejection pass: compare output against real examples, check product-image reliance, information density, readable text, and compliance-safe phrasing.
+2. Pick an operating mode. If research is needed, copy or recreate `templates/research-template.csv` and collect 5-15 examples before designing.
+3. Research real platform-native examples before designing. Prefer current TikTok/Instagram search results, creator posts, ad libraries, brand pages, and saved screenshots over generic marketing advice.
+4. Extract formats, not exact creative. Use `templates/winning-post-audit.md` to capture hooks, slide structures, density, visual grammar, CTA patterns, comment loops, and risk notes. Do not copy creator wording, layout, images, or identity.
+5. Build a production bank with columns for `id`, `format`, `category`, `hook`, `slide_plan`, `caption_seed`, `cta`, `evidence_pattern`, and `compliance_note`.
+6. Make 3 visual directions before final generation when no direction has been accepted. Use `references/visual-audit.md` to judge whether the output feels native to beauty SNS.
+7. Generate 9:16 assets only after the content bank and visual direction are accepted or clearly implied.
+8. Run a rejection pass: compare output against the audited patterns, check product-image reliance, information density, readable text, and compliance-safe phrasing.
 
 ## Format Families
 
@@ -31,6 +42,15 @@ Use these as starting points, then adapt them to the account and category:
 - Routine insertion: make the situation or routine the story, with product mentions naturally embedded.
 
 For a fuller process, read `references/workflow.md`.
+
+## Research Templates
+
+Use the templates when the task depends on current winning examples:
+
+- `templates/research-template.csv`: lightweight evidence table for inspected posts.
+- `templates/winning-post-audit.md`: pattern extraction checklist for each winning post or cluster.
+
+Keep raw screenshots, creator URLs, handles, and scraped evidence in the user's private workspace unless the user explicitly asks to publish them and rights/privacy have been checked.
 
 ## Compliance Guardrails
 
