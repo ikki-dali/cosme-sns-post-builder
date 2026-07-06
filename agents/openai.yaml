@@ -1,0 +1,7 @@
+interface:
+  display_name: "Cosme SNS Post Builder"
+  short_description: "美容SNS投稿の型抽出からスライド生成まで"
+  default_prompt: "Use $cosme-sns-post-builder to turn a cosmetics topic into a research-backed SNS carousel production kit."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,63 @@
+{
+  "id": "sample-face-powder-tier",
+  "title": "Face powder tier sample",
+  "label": "保存版",
+  "footer": "保存して買う前に見返して",
+  "slides": [
+    {
+      "type": "cards",
+      "title": ["顔面油田と", "乾燥肌、", "同じ粉買うな"],
+      "subtitle": "フェイスパウダー買い分け",
+      "items": [
+        { "name": "Oil-control powder", "note": "T-zone touch-up", "color": "#d9f2eb" },
+        { "name": "Soft glow powder", "note": "dry cheeks", "color": "#f4dde7" },
+        { "name": "Pressed compact", "note": "carry pouch", "color": "#efe2cf" }
+      ],
+      "note": "人気順ではなく、肌質と使う場所で分ける投稿。"
+    },
+    {
+      "type": "tier",
+      "title": ["パウダーTier", "これで見る"],
+      "subtitle": "人気順じゃなく肌質で仕分け",
+      "rows": [
+        {
+          "rank": "SSS",
+          "label": "皮脂守り",
+          "color": "#ffe36d",
+          "items": [
+            { "name": "Oil-control powder", "note": "小鼻・眉間" },
+            { "name": "Matte loose powder", "note": "Tゾーン" }
+          ]
+        },
+        {
+          "rank": "SS",
+          "label": "仕上がり",
+          "color": "#ffd8e4",
+          "items": [
+            { "name": "Glow setting powder", "note": "頬は薄く" },
+            { "name": "Moist veil powder", "note": "乾燥寄り" }
+          ]
+        },
+        {
+          "rank": "S",
+          "label": "毎日用",
+          "color": "#dbf3ea",
+          "items": [
+            { "name": "Pressed compact", "note": "直しやすい" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": ["肌質と予算", "コメントして"],
+      "subtitle": "次は候補を返す",
+      "examples": [
+        "脂性肌 / 予算2000円",
+        "乾燥肌 / ツヤは残したい",
+        "持ち歩き用がほしい"
+      ],
+      "note": "PR/提供/アフィリエイト有無は公開前に確認。"
+    }
+  ]
+}
